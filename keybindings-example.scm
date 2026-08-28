@@ -11,7 +11,8 @@
            (t ":switch-to-title-case")
            (S ":switch-to-sentence-case")
            (s ":switch-to-snake-case")
-           (k ":switch-to-kebab-case")))
+           (k ":switch-to-kebab-case")
+           (C ":switch-to-constant-case")))
   (select ("`"
            (a ":switch-to-alternate-case")
            (u ":switch-to-uppercase")
@@ -21,4 +22,5 @@
            (t ":switch-to-title-case")
            (S ":switch-to-sentence-case")
            (s ":switch-to-snake-case")
-           (k ":switch-to-kebab-case"))))
+           (k ":switch-to-kebab-case")
+           (C ":switch-to-constant-case"))))
